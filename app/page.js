@@ -3,12 +3,11 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const images = [
-  "/photos/photo1.jpeg",
-  "/photos/photo2.jpeg",
-  "/photos/photo4.jpeg",
-  "/photos/photo5.jpeg",
-  "/photos/photo6.jpeg",
-  "/photos/photo7.jpeg"
+  "/photos/photo1.webp",
+  "/photos/photo2.webp",
+  "/photos/photo4.webp",
+  "/photos/photo5.webp",
+  "/photos/photo6.webp",
 ];
 
 export default function Home() {
